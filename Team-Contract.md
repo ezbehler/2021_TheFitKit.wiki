@@ -26,3 +26,5 @@
 * **How should we manage non-participation?**
   * _We should try to reach out to the person who is struggling and if they continue to not participate we should inform the instructor._
 
+#### Team Signatures
+T Tomczak
