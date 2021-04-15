@@ -14,4 +14,4 @@ The database will be able to update data after a user enters their initial data 
 3. Their could be issues with the contact form.
 
 ###### Team Signatures
-C Marek G Behler 
+C Marek G Behler T Tomczak
