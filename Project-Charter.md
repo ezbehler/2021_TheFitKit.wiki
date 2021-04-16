@@ -4,7 +4,7 @@ Customers that regularly participate in exercise or want to learn about diets an
 Fit Kit does not tell a customer which diet to follow or which types of exercise they should implement in their life. Requirement for the project is a working internet browser and access to the internet. It does not contain offline features.
 
 ## How We Are Going to Create the Website
-We plan to use ASP-.NET core to make the website. C#, HTML, CSS, and, JavaScript, jQuery, SQL will also be used in the design process. Azure will be used to host our site.
+We plan to use ASP-.NET core to make the website. C#, HTML, CSS, JavaScript, jQuery, and SQL will also be used in the design process. Azure will be used to host our site.
 The database will be able to update data after a user enters their initial data into the database.
 
 Requirements for the project is a working internet browser and access to the internet. It does not contain offline features. For developers, they can clone the repository.
