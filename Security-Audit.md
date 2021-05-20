@@ -1,7 +1,10 @@
 # Potential Risks
-The biggest security risk we face with this project is database injections. The team knew from the beginning of this project, that the database would be the biggest risk of security. Obviously, data is stored in the database and it becomes to the most desirable thing to access. Its possible hackers can add JavaScript to the sign in form. This JavaScript would then send the information to the hacker giving them the information they want.
+The biggest security risk we face with this project is database injections (SQL Injection). The team knew from the beginning of this project, that the database would be the biggest risk of security. Obviously, data is stored in the database and it becomes to the most desirable thing to access. Its possible hackers can add JavaScript to the sign in form (Kalman). This JavaScript would then send the information to the hacker giving them the information they want.
 
 To prevent injections, we can make sure users do not have a lot of privileges to the database. That is if they can gain access to the database itself. Standard users will not know how to attempt this, but the users with malicious intention know what to do. Then preventing attackers from altering JavaScript code we have. Attackers can change everything without our detection. Which will cause a problem in the long term.
+
+* SQL Injection, www.w3schools.com/sql/sql_injection.asp.
+* Kalman, Gergely. “10 Most Common Web Security Vulnerabilities.” Toptal Engineering Blog, Toptal, 29 May 2014, www.toptal.com/security/10-most-common-web-security-vulnerabilities#:~:text=What%20are%20the%20most%20common,insecure%20components%2C%20and%20unfiltered%20redirects.
 
 # Security Improvement
 Two ways we will try to implement is encrypted passwords and limiting user access to the database. I do not see the user needing much access to the physically database, but they also do not have full admin rights to it. Our third improvement will be making sure our JavaScript does not get tampered with or try limiting it. The information submitted should not be sent anywhere other than the webpage. And it should not redirect the user to new page. Redirecting is always a red flag, but most people are unaware of the dangers it presents.
